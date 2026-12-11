@@ -1,0 +1,1 @@
+This is the training and validation data of adsorption energies on Cu-Pt-Sn-Zn high-entropy (111) surfaces. This data is a part of the research article title "Active-site ensembles govern formate selectivity on Cu–Pt–Sn–Zn high-entropy alloy catalysts during CO2 reduction", Chemical Engineering Journal, 2026.
